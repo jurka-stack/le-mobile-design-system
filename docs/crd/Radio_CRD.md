@@ -1,15 +1,15 @@
 ---
 id: radio
 name: Radio
-version: 0.1.2
+version: 0.1.3
 format: 2
-lifecycle: backlog
+lifecycle: active
 tier: core
 composition: basic
 category: forms
 status:
   requirements: complete
-  design_specs: not_started
+  design_specs: in_progress
   implementation: not_started
   docs_guidance: in_progress
 figma:
