@@ -46,7 +46,8 @@ with it.
 
 ## Component tokens
 
-The Component collection starts empty. Naming and when to add one: `token_conventions`
+The Component collection holds one set, `control`: 16 `control/base/…` tokens (`unchecked` background and
+border, `checked` background and ink, each in default, hover, pressed and disabled). Naming and when to add one: `token_conventions`
 § Component names and § Adding a token.
 
 **Components bind `background/structure/*`, never `background/surface/*`.** Surface is the page
@@ -125,6 +126,15 @@ Each rule, and the question it raises for every new component.
   that stops partway round the curve.
 - **Icon and label rows centre on the cross axis.**
 - **Interactive targets are at least 24×24** (`docs/design/accessibility.md`).
+
+## About the designer
+
+- **Role and experience**: product designer who has used and created two design systems.
+- **Platforms**: designs for web and Android. This design system is for **Android**, so CRDs cover
+  Android.
+- **First component**: Radio.
+- **How to challenge**: direct and brisk on design system basics, with more explanation where
+  Android behaviour differs from web.
 
 ---
 

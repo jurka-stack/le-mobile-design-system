@@ -43,7 +43,7 @@ Pick any basic component: one building block, not made of other components.
 - **"Write the CRD for {component}."** Claude researches the component, then interviews you.
 - **"Review the {component} CRD."** A second opinion, concerns only. Best in a fresh session.
 - **"Design the {component} component in Figma, from the CRD and my concept: {link}."**
-  Sketch your concept first on your copy of the **❖ Your first component** page. Right-click
+  Sketch your concept first on your component's page, e.g. **❖ Radio**. Right-click
   the sketch, choose **Copy link to selection**, and paste it in place of `{link}`. Claude finds
   the CRD by name and follows your concept. No concept? Leave off "and my concept" and the
   link: Claude designs from the file's tokens and any components already in it.
