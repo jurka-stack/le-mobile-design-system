@@ -1,7 +1,7 @@
 ---
 id: radio
 name: Radio
-version: 0.1.3
+version: 0.1.4
 format: 2
 lifecycle: active
 tier: core
@@ -125,6 +125,9 @@ options.
 
 | Property | Type | Default | Options | Description |
 |---|---|---|---|---|
+| Label | Text | Radio label | | |
+| value | Variant | unselected | unselected, selected | |
+| state | Variant | default | default, pressed, focus, disabled | |
 
 ## Design decisions
 
@@ -138,6 +141,12 @@ options.
   match Android and TalkBack. The shared colour names keep checked and unchecked.
 * 2026-12-29: A selected radio still reports a tap (B1), as Android's own radio does; the parent can
   ignore it.
+* 2026-12-29: The dot size has its own token in the shared control set, over a new raw size: the
+  sketch and Android's own radio need a size the scale lacks.
+* 2026-12-29: The label is styled like Checkbox's, so the two line up in forms.
+* 2026-12-29: A disabled selected radio uses the darker disabled mark colour, not the pale fill, so
+  the selection stays visible.
+* 2026-12-29: Pressed changes colour only, with no ripple halo: the shared colours already show it.
 
 ---
 
