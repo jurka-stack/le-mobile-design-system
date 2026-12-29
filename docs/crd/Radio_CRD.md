@@ -1,7 +1,7 @@
 ---
 id: radio
 name: Radio
-version: 0.2.0
+version: 0.3.0
 format: 2
 lifecycle: active
 tier: core
@@ -11,7 +11,7 @@ status:
   requirements: complete
   design_specs: complete
   implementation: not_started
-  docs_guidance: in_progress
+  docs_guidance: complete
 figma:
 docs_site:
 related_crds:
@@ -173,12 +173,20 @@ options.
 **Patterns:**
 
 * Put the most common option first.
+* Preselect the most common or safest option.
+* Stack radios vertically, one full-width row each.
+* When choosing nothing is valid, offer a "None" option.
+* In dialogs and sheets, apply the choice when the person confirms, not on tap.
 
 **Content:**
 
 * Keep labels short and parallel in wording.
 * No end punctuation.
+* Start each label with the word that sets it apart.
 
 ## Gotchas
 
 * Selecting one radio doesn't unselect the others; the parent does that (B2).
+* Say nearby why an option is disabled, or people think the app is broken.
+* Give the group its own label, or TalkBack reads the options without the question.
+* Choosing a radio shouldn't move the person to another screen by itself.
