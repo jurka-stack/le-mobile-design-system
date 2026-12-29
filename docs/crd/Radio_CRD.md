@@ -1,7 +1,7 @@
 ---
 id: radio
 name: Radio
-version: 0.3.0
+version: 0.3.1
 format: 2
 lifecycle: active
 tier: core
@@ -12,7 +12,7 @@ status:
   design_specs: complete
   implementation: not_started
   docs_guidance: complete
-figma:
+figma: https://www.figma.com/design/xxYlQ4moLMNX3iKhvzQlX8/CRD-DS-workflow-starter?node-id=2012-512
 docs_site:
 related_crds:
   dependency: []
