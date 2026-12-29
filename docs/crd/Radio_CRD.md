@@ -1,7 +1,7 @@
 ---
 id: radio
 name: Radio
-version: 0.1.1
+version: 0.1.2
 format: 2
 lifecycle: backlog
 tier: core
@@ -76,6 +76,7 @@ options.
 * B7: When a radio becomes selected, the dot scales in.
 * B8: When a radio becomes unselected, the dot scales out.
 * B9: With system animations removed, the dot appears and disappears instantly.
+* B10: A radio that is already selected when it first appears shows the dot without animating.
 
 ## Content
 
@@ -91,6 +92,8 @@ options.
 
 **Composition rules:**
 
+* I1: [review] A radio is only used inside a group.
+
 **Children:** none.
 
 **Used in:** Radio group (no CRD yet).
@@ -105,7 +108,7 @@ options.
 * The radio selecting itself: two radios could end up selected.
 * Truncated label: people could choose without reading the whole option.
 * Circle and label as separate focus stops: the control would lose its name.
-* Green selected colour, for radio or all controls: radio and checkbox should match.
+* Green selected colour, for radio or all controls: nothing calls for a second control colour.
 
 ## Open questions
 
@@ -132,7 +135,7 @@ options.
 * 2026-12-29: B6 departs from the rule that icon and label rows centre, so the circle stays with
   the start of the option.
 * 2026-12-29: States are named selected and unselected, not Checkbox's checked and unchecked, to
-  match Android and TalkBack.
+  match Android and TalkBack. The shared colour names keep checked and unchecked.
 * 2026-12-29: A selected radio still reports a tap (B1), as Android's own radio does; the parent can
   ignore it.
 
@@ -150,13 +153,13 @@ options.
 
 ## Usage
 
-**When to use:** choosing exactly one option from a short, visible list.
+**When to use:** people should compare all the options at once, without opening a dropdown.
 
 **When not to use:**
 
-* Several options can be chosen: use Checkbox.
-* A single on/off setting: use Switch.
-* The list is long: use a dropdown.
+* A filter where people pick any number: use Checkbox.
+* A single setting that is on or off: use Switch.
+* A list too long to scan, such as countries: use a dropdown.
 
 **Patterns:**
 
@@ -169,5 +172,4 @@ options.
 
 ## Gotchas
 
-* A radio on its own won't clear or switch off other radios: its parent decides what is selected
-  (B2).
+* Selecting one radio doesn't unselect the others; the parent does that (B2).
