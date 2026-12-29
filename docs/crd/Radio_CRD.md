@@ -1,7 +1,7 @@
 ---
 id: radio
 name: Radio
-version: 0.3.1
+version: 1.0.0
 format: 2
 lifecycle: active
 tier: core
@@ -68,7 +68,7 @@ options.
 
 * B1: Tapping anywhere on the container of an enabled radio, selected or unselected, reports that it
   was chosen.
-* B2: A radio never changes its own selected value; it shows the value its parent gives it.
+* B2: A radio never changes its own selected value; it shows the value its group gives it.
 * B3: Tapping a selected radio leaves it selected.
 * B4: A disabled radio reports nothing when tapped.
 * B5: A long label wraps onto more lines and is never truncated.
@@ -139,7 +139,7 @@ options.
   the start of the option.
 * 2026-12-29: States are named selected and unselected, not Checkbox's checked and unchecked, to
   match Android and TalkBack. The shared colour names keep checked and unchecked.
-* 2026-12-29: A selected radio still reports a tap (B1), as Android's own radio does; the parent can
+* 2026-12-29: A selected radio still reports a tap (B1), as Android's own radio does; the group can
   ignore it.
 * 2026-12-29: The dot size has its own token in the shared control set, over a new raw size: the
   sketch and Android's own radio need a size the scale lacks.
@@ -186,7 +186,7 @@ options.
 
 ## Gotchas
 
-* Selecting one radio doesn't unselect the others; the parent does that (B2).
+* Selecting one radio doesn't unselect the others; the group does that (B2).
 * Say nearby why an option is disabled, or people think the app is broken.
 * Give the group its own label, or TalkBack reads the options without the question.
 * Choosing a radio shouldn't move the person to another screen by itself.
