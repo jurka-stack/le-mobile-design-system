@@ -1,7 +1,7 @@
 ---
 id: radio
 name: Radio
-version: 0.1.0
+version: 0.1.1
 format: 2
 lifecycle: backlog
 tier: core
@@ -66,7 +66,8 @@ options.
 
 ## Behaviour
 
-* B1: Tapping anywhere on the container of an enabled radio reports that it was chosen.
+* B1: Tapping anywhere on the container of an enabled radio, selected or unselected, reports that it
+  was chosen.
 * B2: A radio never changes its own selected value; it shows the value its parent gives it.
 * B3: Tapping a selected radio leaves it selected.
 * B4: A disabled radio reports nothing when tapped.
@@ -132,6 +133,8 @@ options.
   the start of the option.
 * 2026-12-29: States are named selected and unselected, not Checkbox's checked and unchecked, to
   match Android and TalkBack.
+* 2026-12-29: A selected radio still reports a tap (B1), as Android's own radio does; the parent can
+  ignore it.
 
 ---
 
